@@ -6,11 +6,11 @@
     "dev": "astro dev",
     "dev:network": "astro dev --host",
     "start": "astro dev",
-    "build": "astro check && astro build && node scripts/rewrite-base.mjs",
+    "build": "astro build && node scripts/rewrite-base.mjs",
     "preview": "astro preview",
     "preview:network": "astro dev --host",
     "astro": "astro",
-    "lint": "eslint .",
+    "lint": "astro check",
     "lint:fix": "eslint . --fix"
   },
   "dependencies": {
